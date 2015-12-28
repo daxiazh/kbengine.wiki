@@ -1,4 +1,3 @@
-# KBEngine
 ## 2015-12-27
 #### **machine**
 1. main.cpp
